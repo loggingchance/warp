@@ -1,0 +1,271 @@
+{
+  "app": {
+    "acronym": "WARP",
+    "fullName": "Work Accounting for Real Projects",
+    "tagline": "Profit from Projects",
+    "domain": "warp.vtfbs.com",
+    "githubOwner": "loggingchance",
+    "suggestedRepo": "loggingchance/warp",
+    "author": "Dr. Steven Bick",
+    "organization": "Northeast Forests LLC & Vermont Forest Business School",
+    "website": "https://www.vtfbs.com/",
+    "aboutText": "This app is brought to you by Dr. Steven Bick of Northeast Forests LLC and the VT Forest Business School. Northeast Forests provides research, extension and support services to the forest products industry and the working landscape.",
+    "disclaimer": "The app should be used for informational purposes and provides no guarantee of financial success."
+  },
+  "overheadCategories": [
+    {
+      "id": "insurance",
+      "label": "Insurance",
+      "excelCell": "E6",
+      "helpText": "Include liability and equipment insurance; do not include worker's comp insurance here."
+    },
+    {
+      "id": "rent",
+      "label": "Rent",
+      "excelCell": "E7",
+      "helpText": "A total from actual expenses is best; absent this information, 7% of gross revenue is suggested."
+    },
+    {
+      "id": "office",
+      "label": "Office Expenses",
+      "excelCell": "E8",
+      "helpText": "General office supplies, software, bookkeeping, postage, and administrative costs."
+    },
+    {
+      "id": "vehicle",
+      "label": "Vehicle Expenses",
+      "excelCell": "E9",
+      "helpText": "Use the standard mileage rate, multiplied by annual work miles; do not include trucking expenses here."
+    },
+    {
+      "id": "supplies",
+      "label": "Work Supplies",
+      "excelCell": "E10",
+      "helpText": "Include all stocked or purchased items not directly related to repairs & maintenance."
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "excelCell": "E11",
+      "helpText": "Work-related travel, lodging, and per-diem expenses not captured under vehicle mileage."
+    },
+    {
+      "id": "utilities",
+      "label": "Utilities",
+      "excelCell": "E12",
+      "helpText": "Include phone, internet service, shop and office heat and costs of related services here."
+    },
+    {
+      "id": "other",
+      "label": "Other Expenses",
+      "excelCell": "E13",
+      "helpText": "Include any business expenses that do not fall into the other categories (e.g. workshops, licensing expenses, etc.)."
+    }
+  ],
+  "irsTaxFormReference": [
+    {
+      "businessType": "Sole Proprietor (dba)",
+      "irsForm": "1040, Sch C"
+    },
+    {
+      "businessType": "Pass Through LLC",
+      "irsForm": "1040, Sch C"
+    },
+    {
+      "businessType": "C Corporation",
+      "irsForm": "Form 1120"
+    },
+    {
+      "businessType": "LLCs filing as C Corp",
+      "irsForm": "Form 1120"
+    },
+    {
+      "businessType": "S Corporations",
+      "irsForm": "Form 1120-S"
+    }
+  ],
+  "workingDaysOptions": [
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180,
+    185,
+    190,
+    195,
+    200,
+    205,
+    210,
+    215,
+    220,
+    225,
+    230,
+    235,
+    240,
+    245,
+    250,
+    255,
+    260,
+    265,
+    270,
+    275,
+    280,
+    285,
+    290,
+    295,
+    300,
+    305,
+    310,
+    315,
+    320,
+    325,
+    330,
+    335,
+    340,
+    345,
+    350,
+    355,
+    360
+  ],
+  "workingDaysDefault": 240,
+  "workingDaysPrompt": {
+    "title": "Productive Days",
+    "body": "How many days do you have to devote directly to projects each year? Note that there are 260 weekdays in most years (though none of us work all of them) and 104 or so weekend days (and most of us work some of them!).",
+    "subtitle": "Number of days you have available for work in a year; e.g. 50 weeks x 5 days/week = 250 days"
+  },
+  "businessSpecsFields": [
+    {
+      "id": "assetValueStart",
+      "label": "Business Asset Value – Start of Year",
+      "subtitle": "FMV of all equipment on Jan. 1",
+      "excelCell": "D6",
+      "unit": "USD",
+      "default": 0
+    },
+    {
+      "id": "assetValueEnd",
+      "label": "Business Asset Value – End of Year",
+      "subtitle": "FMV of all equipment at year's end",
+      "excelCell": "D8",
+      "unit": "USD",
+      "default": 0
+    },
+    {
+      "id": "coreValue",
+      "label": "Core Value",
+      "subtitle": "FMV of assets at a future sale date",
+      "excelCell": "D10",
+      "unit": "USD",
+      "default": 0
+    },
+    {
+      "id": "workingDays",
+      "label": "Working Days in a Year",
+      "subtitle": "Number of days you have available for work in a year; e.g. 50 weeks x 5 days/week = 250 days",
+      "excelCell": "D12",
+      "unit": "days",
+      "default": 240,
+      "options": "workingDaysOptions (30..360, step 5)"
+    },
+    {
+      "id": "annualOverhead",
+      "label": "Annual Overhead",
+      "subtitle": "Carried over from Overhead Worksheet",
+      "excelCell": "D14",
+      "unit": "USD",
+      "readonly": true
+    },
+    {
+      "id": "annualLoanPayments",
+      "label": "Annual Loan Payments",
+      "subtitle": "Total annual equipment and business loan payments (principal + interest)",
+      "legacySubtitleBug": "(total annual payroll and owner salary)",
+      "excelCell": "D16",
+      "unit": "USD",
+      "default": 0
+    },
+    {
+      "id": "annualPayroll",
+      "label": "Annual Payroll",
+      "subtitle": "Total annual payroll and owner salary; always include an owner/operator salary even if you do not take one",
+      "excelCell": "D18",
+      "unit": "USD",
+      "default": 0
+    },
+    {
+      "id": "nonDepreciableInvestment",
+      "label": "Non-Depreciable Investment",
+      "subtitle": "Investments made in things that do not wear out over time",
+      "excelCell": "D20",
+      "unit": "USD",
+      "default": 0
+    }
+  ],
+  "designTokens": {
+    "theme": "Hardwood & Deciduous Forest (STRICTLY NO CONIFERS)",
+    "colors": {
+      "bgCanvas": "#F7F3EC",
+      "bgSurface": "#FFFDF9",
+      "bgSubtle": "#EFE8DC",
+      "borderWood": "#DDD1BE",
+      "textPrimary": "#231A14",
+      "textSecondary": "#5C4B3E",
+      "accentCanopy": "#2F5233",
+      "accentBirchLeaf": "#4A7C59",
+      "accentMapleAmber": "#B86B28",
+      "accentHeartwoodGold": "#C49A3A",
+      "semanticProfitBg": "#E6F3EA",
+      "semanticProfitText": "#1B5E20",
+      "semanticLossBg": "#FBE9E7",
+      "semanticLossText": "#9E2A2B",
+      "semanticBufferBg": "#FDF3E3",
+      "semanticBufferText": "#8C4D14"
+    },
+    "forbiddenMotifs": [
+      "pine",
+      "spruce",
+      "fir",
+      "hemlock",
+      "cedar",
+      "evergreen trees",
+      "pine needles",
+      "pinecones",
+      "triangular conifer silhouettes"
+    ],
+    "approvedMotifs": [
+      "sugar maple leaf",
+      "white oak leaf",
+      "paper birch leaf",
+      "beech leaf",
+      "hardwood end-grain growth rings",
+      "subtle planed oak/maple grain lines"
+    ]
+  }
+}
+

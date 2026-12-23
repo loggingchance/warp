@@ -1,0 +1,58 @@
+{
+  "overhead": {
+    "insurance": 14000,
+    "rent": 6000,
+    "office": 2400,
+    "vehicle": 9600,
+    "supplies": 4800,
+    "travel": 1200,
+    "utilities": 3600,
+    "other": 2400
+  },
+  "businessSpecs": {
+    "assetValueStart": 320000,
+    "assetValueEnd": 280000,
+    "coreValue": 120000,
+    "workingDays": 220,
+    "annualLoanPayments": 55000,
+    "annualPayroll": 110000,
+    "nonDepreciableInvestment": 25000
+  },
+  "project": {
+    "name": "Sugarbush North Lot",
+    "totalJobIncome": 42000,
+    "jobSpecificCosts": 4500,
+    "daysDevoted": 22
+  },
+  "schedule": {
+    "startDate": "2027-01-04",
+    "plannedEnd": "2027-02-05",
+    "endWithBuffer": "2027-02-19",
+    "currentDate": ""
+  },
+  "durationEstimator": {
+    "startDate": "2027-01-04",
+    "tasks": [
+      {
+        "name": "Landing & skid trail prep",
+        "low": 2,
+        "high": 4
+      },
+      {
+        "name": "Felling & skidding hardwood sawlogs",
+        "low": 10,
+        "high": 16
+      },
+      {
+        "name": "Trucking & landing cleanup",
+        "low": 3,
+        "high": 5
+      },
+      {
+        "name": "Waterbars & closeout",
+        "low": 1,
+        "high": 3
+      }
+    ]
+  }
+}
