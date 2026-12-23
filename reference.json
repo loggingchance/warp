@@ -17,7 +17,7 @@
       "id": "insurance",
       "label": "Insurance",
       "excelCell": "E6",
-      "helpText": "Include liability and equipment insurance; do not include worker's comp insurance here."
+      "helpText": "Liability and equipment insurance. Include workers’ compensation with annual payroll instead."
     },
     {
       "id": "rent",
@@ -35,13 +35,13 @@
       "id": "vehicle",
       "label": "Vehicle Expenses",
       "excelCell": "E9",
-      "helpText": "Use the standard mileage rate, multiplied by annual work miles; do not include trucking expenses here."
+      "helpText": "Business-use vehicle expenses: choose actual costs or an applicable standard mileage method, not both. If using mileage, do not also enter that vehicle’s fuel, repairs, insurance or depreciation. Job-specific log trucking goes under project costs."
     },
     {
       "id": "supplies",
       "label": "Work Supplies",
       "excelCell": "E10",
-      "helpText": "Include all stocked or purchased items not directly related to repairs & maintenance."
+      "helpText": "Stocked and purchased supplies. Equipment parts and repairs go under Other Expenses or job-specific costs, not twice."
     },
     {
       "id": "travel",
@@ -59,28 +59,28 @@
       "id": "other",
       "label": "Other Expenses",
       "excelCell": "E13",
-      "helpText": "Include any business expenses that do not fall into the other categories (e.g. workshops, licensing expenses, etc.)."
+      "helpText": "Include recurring machinery fuel, equipment repairs and maintenance that cannot be assigned to a single job, plus licensing, training and other overhead. Put job-specific fuel or repairs under project costs and count each cost once."
     }
   ],
   "irsTaxFormReference": [
     {
-      "businessType": "Sole Proprietor (dba)",
-      "irsForm": "1040, Sch C"
+      "businessType": "Sole proprietor",
+      "irsForm": "Form 1040, Schedule C (generally)"
     },
     {
-      "businessType": "Pass Through LLC",
-      "irsForm": "1040, Sch C"
+      "businessType": "Individually owned single-member LLC (disregarded entity)",
+      "irsForm": "Form 1040, Schedule C (generally, unless elected corporate taxation)"
     },
     {
-      "businessType": "C Corporation",
+      "businessType": "Partnership or multi-member LLC taxed as a partnership",
+      "irsForm": "Form 1065; Schedule K-1 for partners"
+    },
+    {
+      "businessType": "C corporation or LLC taxed as a C corporation",
       "irsForm": "Form 1120"
     },
     {
-      "businessType": "LLCs filing as C Corp",
-      "irsForm": "Form 1120"
-    },
-    {
-      "businessType": "S Corporations",
+      "businessType": "S corporation or LLC taxed as an S corporation",
       "irsForm": "Form 1120-S"
     }
   ],
@@ -163,7 +163,7 @@
     {
       "id": "assetValueStart",
       "label": "Business Asset Value – Start of Year",
-      "subtitle": "FMV of all equipment on Jan. 1",
+      "subtitle": "Fair market value of equipment on Jan. 1. Exclude vehicles whose cost is already covered by a standard mileage allowance.",
       "excelCell": "D6",
       "unit": "USD",
       "default": 0
@@ -171,7 +171,7 @@
     {
       "id": "assetValueEnd",
       "label": "Business Asset Value – End of Year",
-      "subtitle": "FMV of all equipment at year's end",
+      "subtitle": "Fair market value of the same equipment at year’s end.",
       "excelCell": "D8",
       "unit": "USD",
       "default": 0
@@ -187,7 +187,7 @@
     {
       "id": "workingDays",
       "label": "Working Days in a Year",
-      "subtitle": "Number of days you have available for work in a year; e.g. 50 weeks x 5 days/week = 250 days",
+      "subtitle": "How many working days can you devote directly to projects each year, after allowing for administration, weather and downtime? Example: 50 weeks × 5 days = 250 days.",
       "excelCell": "D12",
       "unit": "days",
       "default": 240,
@@ -213,7 +213,7 @@
     {
       "id": "annualPayroll",
       "label": "Annual Payroll",
-      "subtitle": "Total annual payroll and owner salary; always include an owner/operator salary even if you do not take one",
+      "subtitle": "Total annual payroll, owner salary (even if you do not draw one), employer payroll taxes, benefits and workers’ compensation premiums. Do not also count these in overhead.",
       "excelCell": "D18",
       "unit": "USD",
       "default": 0
@@ -268,4 +268,3 @@
     ]
   }
 }
-
